@@ -4,7 +4,7 @@
 
 (Image credit: RStudio is a trademark of RStudio, PBC) 
 
-#### Here you will find a collection of Exploratory Data Analysis in R Workshops prepared by the staff of the [Data Science Institute](https://datascience.arizona.edu/)
+Here you will find a collection of Exploratory Data Analysis in R Workshops prepared by the staff of the [Data Science Institute](https://datascience.arizona.edu/)
 
 ***
 

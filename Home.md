@@ -22,7 +22,7 @@ Exploring the normality of numerical columns in a novel data set and producing p
 
 ***
 
-#### [Visit our available Digital Learning Resources Library!](https://github.com/ua-data7/LearningResources/wiki)
+[Visit our available Digital Learning Resources Library!](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 

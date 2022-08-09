@@ -50,7 +50,7 @@ Assess relationships within a novel data set using publication quality tables an
 
 ***
 
-Created: 07/22/2022 (G. Chism); Last up date: 07/22/2022
+Created: 07/22/2022 (G. Chism); Last update: 08/09/2022
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/CC_BY-NC-SA.svg/800px-CC_BY-NC-SA.svg.png?20181117113353" width="150" height="50" /> [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
